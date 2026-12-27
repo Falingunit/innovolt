@@ -1,10 +1,10 @@
 SIM ?= icarus
 TOPLEVEL_LANG = verilog
 
-VERILOG_SOURCES = $(wildcard $(CURDIR)/rtl/*.v)
+VERILOG_SOURCES = $(shell find $(CURDIR)/rtl -name '*.v')
 
-COCOTB_TOPLEVEL ?= alu
-COCOTB_TEST_MODULES ?= test_alu
+COCOTB_TOPLEVEL ?= pc
+COCOTB_TEST_MODULES ?= test_pc
 
 export PYTHONPATH := $(CURDIR)/tests:$(PYTHONPATH)
 

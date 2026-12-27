@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="cocotb tests"><testsuite name="test_alu" errors="0" failures="1" skipped="0" tests="1" time="0.020" timestamp="2026-12-27T15:48:38.877729+00:00" hostname="falingunit"><testcase classname="test_alu" name="test_alu" time="0.020"><failure message="opcode=0101, a=1, b=15, expected=1, got=0000&#10;assert 0 == 1&#10; +  where 0 = int(LogicArray('0000', Range(3, 'downto', 0)))" type="AssertionError">Traceback (most recent call last):
+  File "/home/falingunit/Projects/verilog/cpu/tests/test_alu.py", line 48, in test_alu
+    assert int(actual) == expected, (
+AssertionError: opcode=0101, a=1, b=15, expected=1, got=0000
+assert 0 == 1
+ +  where 0 = int(LogicArray('0000', Range(3, 'downto', 0)))
+</failure><properties><property name="cocotb" value="True" /><property name="random_seed" value="1798386518" /><property name="file" value="/home/falingunit/Projects/verilog/cpu/tests/test_alu.py" /><property name="line" value="28" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="1312.0" /><property name="sim_time_duration" value="1312.0" /><property name="sim_time_ratio" value="64298.407343483246" /></properties><system-err>Test failed with COCOTB_RANDOM_SEED=1798386518
+</system-err></testcase></testsuite></testsuites>
